@@ -9,7 +9,7 @@
     <a href="https://www.linkedin.com/in/ihtishamul-hasan">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:your-email@example.com">
+    <a href="mailto:ihtishamulhasaaan@gmail.com">
       <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&amp;logo=maildotru&amp;logoColor=white" alt="Email" />
     </a>
   </p>
